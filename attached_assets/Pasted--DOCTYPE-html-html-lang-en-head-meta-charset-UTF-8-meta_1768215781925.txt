@@ -1,0 +1,1733 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Brand Talk India</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="Brand Talk India &raquo; Feed" href="https://brandtalkindia.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Brand Talk India &raquo; Comments Feed" href="https://brandtalkindia.com/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://brandtalkindia.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbrandtalkindia.com%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://brandtalkindia.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbrandtalkindia.com%2F&#038;format=xml" />
+<style id='wp-img-auto-sizes-contain-inline-css' type='text/css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--nexa-bold: Nexa Bold;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-nexa-bold-font-family{font-family: var(--wp--preset--font-family--nexa-bold) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='uaf_client_css-css' href='https://brandtalkindia.com/wp-content/uploads/useanyfont/uaf.css?ver=1764363684' type='text/css' media='all' />
+<link rel='stylesheet' id='wpcustom-cursors-css' href='https://brandtalkindia.com/wp-content/plugins/wp-custom-cursors/public/css/wp_custom_cursors_main_style.css?ver=3.3' type='text/css' media='all' />
+<link rel='stylesheet' id='contact-form-7-css' href='https://brandtalkindia.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.4' type='text/css' media='all' />
+<style id='contact-form-7-inline-css' type='text/css'>
+.wpcf7 .wpcf7-recaptcha iframe {margin-bottom: 0;}.wpcf7 .wpcf7-recaptcha[data-align="center"] > div {margin: 0 auto;}.wpcf7 .wpcf7-recaptcha[data-align="right"] > div {margin: 0 0 0 auto;}
+/*# sourceURL=contact-form-7-inline-css */
+</style>
+<link rel='stylesheet' id='wpcf7-redirect-script-frontend-css' href='https://brandtalkindia.com/wp-content/plugins/wpcf7-redirect/build/assets/frontend-script.css?ver=2c532d7e2be36f6af233' type='text/css' media='all' />
+<link rel='stylesheet' id='wcf--addons-css' href='https://brandtalkindia.com/wp-content/plugins/animation-addons-for-elementor/assets/css/wcf-addons.min.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='magnific-popup-css' href='https://brandtalkindia.com/wp-content/plugins/extension-for-animation-addons/assets/css/magnific-popup.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='wcf--addons-ex-css' href='https://brandtalkindia.com/wp-content/plugins/extension-for-animation-addons/assets/css/wcf-addons-ex.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='arolax-fonts-css' href='https://fonts.googleapis.com/css?family=DM+Sans%3A300%2C400%3B500%2C600%2C700%2C800%2C900%7CPT+Serif%3A400%3B500%2C600%2C700&#038;ver=2' type='text/css' media='all' />
+<link rel='stylesheet' id='meanmenu-css' href='https://brandtalkindia.com/wp-content/themes/arolax/assets/css/meanmenu.min.css?ver=2' type='text/css' media='all' />
+<link rel='stylesheet' id='bootstrap-css' href='https://brandtalkindia.com/wp-content/themes/arolax/assets/css/bootstrap.min.css?ver=2' type='text/css' media='all' />
+<link rel='stylesheet' id='arolax-style-css' href='https://brandtalkindia.com/wp-content/themes/arolax/assets/css/master.css?ver=2' type='text/css' media='all' />
+<link rel='stylesheet' id='wcf-custom-icons-css' href='https://brandtalkindia.com/wp-content/themes/arolax/assets/css/custom-icons.min.css?ver=2' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/css/custom-frontend.min.css?ver=1767994580' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-post-3-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/css/post-3.css?ver=1767994581' type='text/css' media='all' />
+<link rel='stylesheet' id='widget-video-css' href='https://brandtalkindia.com/wp-content/plugins/elementor/assets/css/widget-video.min.css?ver=3.34.1' type='text/css' media='all' />
+<link rel='stylesheet' id='widget-spacer-css' href='https://brandtalkindia.com/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=3.34.1' type='text/css' media='all' />
+<link rel='stylesheet' id='widget-divider-css' href='https://brandtalkindia.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=3.34.1' type='text/css' media='all' />
+<link rel='stylesheet' id='e-animation-grow-css' href='https://brandtalkindia.com/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css?ver=3.34.1' type='text/css' media='all' />
+<link rel='stylesheet' id='wcf--social-icons-css' href='https://brandtalkindia.com/wp-content/plugins/animation-addons-for-elementor/assets/css/widgets/social-icons.min.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='e-animation-fadeInUp-css' href='https://brandtalkindia.com/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInUp.min.css?ver=3.34.1' type='text/css' media='all' />
+<link rel='stylesheet' id='swiper-css' href='https://brandtalkindia.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5' type='text/css' media='all' />
+<link rel='stylesheet' id='wcf--button-css' href='https://brandtalkindia.com/wp-content/plugins/animation-addons-for-elementor/assets/css/widgets/button.min.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='widget-rating-css' href='https://brandtalkindia.com/wp-content/plugins/elementor/assets/css/widget-rating.min.css?ver=3.34.1' type='text/css' media='all' />
+<link rel='stylesheet' id='wcf--brand-slider-css' defer href='https://brandtalkindia.com/wp-content/plugins/animation-addons-for-elementor/assets/css/widgets/brand-slider.min.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-post-17196-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/css/post-17196.css?ver=1767995127' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-gf-local-roboto-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1743621996' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-gf-local-robotoslab-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1743621997' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-gf-local-dmsans-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/google-fonts/css/dmsans.css?ver=1743621998' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-gf-local-kanit-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/google-fonts/css/kanit.css?ver=1743621999' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-gf-local-instrumentsans-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/google-fonts/css/instrumentsans.css?ver=1743621999' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-gf-local-montserrat-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/google-fonts/css/montserrat.css?ver=1743622001' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-gf-local-plusjakartasans-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/google-fonts/css/plusjakartasans.css?ver=1743622002' type='text/css' media='all' />
+<script type="text/javascript" src="https://brandtalkindia.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" id="wcf--addons-js-extra">
+/* <![CDATA[ */
+var WCF_ADDONS_JS = {"ajaxUrl":"https://brandtalkindia.com/wp-admin/admin-ajax.php","_wpnonce":"00fc013f9c","post_id":"17196","i18n":{"okay":"Okay","cancel":"Cancel","submit":"Submit","success":"Success","warning":"Warning"},"smoothScroller":null,"mode":""};
+//# sourceURL=wcf--addons-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/animation-addons-for-elementor/assets/js/wcf-addons.min.js?ver=6.9" id="wcf--addons-js"></script>
+<link rel="https://api.w.org/" href="https://brandtalkindia.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://brandtalkindia.com/wp-json/wp/v2/pages/17196" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://brandtalkindia.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.9" />
+<link rel="canonical" href="https://brandtalkindia.com/" />
+<link rel='shortlink' href='https://brandtalkindia.com/' />
+   <style id="arolax-theme-global-css">
+      @media (max-width: 767.98px) {.element{ color: #ffbc00; }
+
+body, html{
+  overflow-x:hidden;
+}}   </style>
+   <meta name="generator" content="Elementor 3.34.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<link rel="icon" href="https://brandtalkindia.com/wp-content/uploads/2024/06/cropped-wifi-icon-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://brandtalkindia.com/wp-content/uploads/2024/06/cropped-wifi-icon-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://brandtalkindia.com/wp-content/uploads/2024/06/cropped-wifi-icon-180x180.png" />
+<meta name="msapplication-TileImage" content="https://brandtalkindia.com/wp-content/uploads/2024/06/cropped-wifi-icon-270x270.png" />
+		<style type="text/css" id="wp-custom-css">
+			.hide{
+	display: none !important;
+}
+
+.port .open-offcanvas{
+	filter:invert();
+}
+/* .increasethewidth{
+	width:110vw !important;
+}
+
+.teambackground{
+width:100vw !important;
+}
+ */
+
+h1{
+	font-family:"akira-expanded" !important;	
+}
+
+h2,h3,h4,h5,h6,.nexa li span{
+	font-family:"nexa bold" !important;
+}
+
+.elementor-icon-list-items{
+	justify-content: center !important;
+}
+
+.Operationsteam,.designteam,.seniorteam,.dmteam{
+	justify-content: space-evenly !important;
+}
+/* #D9DCED */
+.paperroll{
+	transform:scale(1.4) !important;
+}
+.center{
+	text-align:center !important;
+}
+.menu a{
+	color: black !important;
+}
+.menu a:hover{
+	color: red !important;
+}
+
+.disableclick{
+	pointer-events: none;
+}
+
+.zoom{
+	transform: scale(1.05) !important;
+}
+.e-fas-arrow-right{
+	padding-right: 10px;
+}
+.e-fas-arrow-left{
+	padding-left: 10px;
+}
+
+.offcanvas__logo-2 a img{
+	transform: scale(0.6) !important;
+}
+	
+.testimonials-section .wcf-arrow-next:hover{
+    background: red !important;
+}
+
+.testimonials-section .wcf-arrow-prev:hover{
+    background: red !important;
+}
+
+.swiper-slicer-image-clone img{
+	width:100vw !important;
+	height: 120vh !important;
+}
+
+.goback{
+	z-index:0 !important;
+}
+
+.robot-img{
+	z-index: 0 !important;
+}
+
+.offcanvas__contact li p:hover{
+	color:red !important;
+}
+
+.movetocentre{
+	margin-top: 30px;
+}
+
+.elementor-element-a9f9ec9{
+	transform: translateY(-100px);
+	z-index:-1;
+}
+
+.cardsclick .wcf__btn a{
+	border: 1px solid white !important;
+	padding:70% 30%;
+	opacity:0 !important;
+}
+
+.y{
+	margin-right:-15px;
+}
+
+.v{
+	margin:0px -15px;
+}
+.A{
+	margin-left: -15px;
+}
+
+@media screen and (max-width:600px){
+	.joya-gl-blog .wcf--title{
+		font-size:35px !important;
+	}
+	.y{
+	margin-right:-10px;
+}
+
+.v{
+	margin:0px -8px;
+}
+	.a{
+		margin:0px -3px;
+	}
+
+	.A{
+	margin-left: -8px;
+}
+	.textred .wcf--title{
+	font-size: 32px !important;
+}
+	.numsmall .wcf--title{
+		font-size: 15px !important;
+	}
+	.numsmall2 .wcf--title{
+		font-size: 25px !important;
+	}
+	
+}
+@media screen and (min-width: 600px) and (max-width: 1000px) {
+	.y{
+	margin-right:-10px;
+}
+
+.v{
+	margin:0px -8px;
+}
+}
+
+.elementor-icon-list-items{
+	display: flex;
+}
+
+.makesmall{
+	font-size: 22px !important;
+	color: black;
+}
+
+.spacex{
+	width:0%;
+	height: 10px;
+}
+
+		</style>
+			<!-- Fonts Plugin CSS - https://fontsplugin.com/ -->
+	<style>
+		@font-face {font-family:'Nexa Bold';src:url('https://brandtalkindia.com/wp-content/uploads/2024/11/Nexa-Bold.otf') format('opentype');}.entry-content h2, .post-content h2, .page-content h2, #content h2, .type-post h2, .type-page h2, .elementor h2 {
+font-family: "Nexa Bold";
+ }
+	</style>
+	<!-- Fonts Plugin CSS -->
+	</head>
+<body class="home wp-singular page-template page-template-elementor_header_footer page page-id-17196 wp-theme-arolax joya-gl-blog arolax-base elementor-default elementor-template-full-width elementor-kit-3 elementor-page elementor-page-17196">
+<div id="wcf--top--scroll" hidden></div><div id="smooth-wrapper"><div id="smooth-content"><div id="page" class="hfeed site">
+    <style>.elementor-8648 .elementor-element.elementor-element-0f475f2{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:10px;--margin-bottom:10px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:20px;--padding-right:20px;--z-index:999;}.elementor-8648 .elementor-element.elementor-element-0f475f2:not(.elementor-motion-effects-element-type-background), .elementor-8648 .elementor-element.elementor-element-0f475f2 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#FFFFFF;}.elementor-8648 .elementor-element.elementor-element-b8e00ec{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-widget-wcf--site-logo .widget-image-caption{color:var( --e-global-color-text );font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );}.elementor-8648 .elementor-element.elementor-element-3573b12{--display:flex;--flex-direction:column;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:center;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-8648 .elementor-element.elementor-element-1448a3c .desktop-menu-active .menu-item a:hover, .elementor-8648 .elementor-element.elementor-element-1448a3c .desktop-menu-active .menu-item a:focus{color:#FE0000;fill:#FE0000;}.elementor-8648 .elementor-element.elementor-element-1448a3c .nav-back-link{gap:50px;}.elementor-8648 .elementor-element.elementor-element-8b779ac{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.offcanvas-close__button-wrapper .off-close-icon svg, .offcanvas-close__button-wrapper .off-close-icon i ,body .offcanvas__close-2 button,body .text-close-button{background-color:#FF0000;}body .offcanvas__area-2 .mean-container .mean-nav ul li a.mean-expand{background-color:#02010100;height:65px;}body .offcanvas__right-2{background-color:#FFFFFF;}body .offcanvas__left-2{background-color:#F6F6F6;}.elementor-8648 .elementor-element.elementor-element-c638dd2.elementor-element{--align-self:flex-end;}.elementor-8648 .elementor-element.elementor-element-c638dd2{z-index:11;}.wcf--info-animated-offcanvas{color:#F30909;font-family:"Montserrat", Sans-serif;text-shadow:0px 0px 10px rgba(0,0,0,0.3);}.offcanvas__close-2 button span{background-color:#F30909;}body .offcanvas__close-2 button span{background-color:#FFFFFF;}body .text-close-button span{background-color:#FFFFFF;}body .text-close-button .bars span{background:#FFFFFF;}.offcanvas__close-2 button{width:80px;height:80px;}.offcanvas-close__button-wrapper .text-close-button{color:#FF0000;}.offcanvas-close__button-wrapper i{color:#FF0000;}.offcanvas-close__button-wrapper svg{fill:#FF0000;}.offcanvas-close__button-wrapper i, .offcanvas-close__button-wrapper svg,.offcanvas-close__button-wrapper .text-close-button{font-family:"Montserrat", Sans-serif;}.offcanvas__area-2 .mean-container .mean-nav ul li a{color:#000000;}.offcanvas__area-2 .mean-container .mean-nav ul li a:hover{color:#717171;}body .offcanvas__area-2 .mean-container .mean-nav ul li a{font-family:"Montserrat", Sans-serif;font-size:36px;font-weight:500;line-height:1.3em;}body .wcf-offcanvas-gl-style .offcanvas__contact li p{color:#000000;}body .wcf-offcanvas-gl-style .offcanvas-6__meta-title,body .wcf-offcanvas-gl-style .offcanvas__contact li p{font-family:"Montserrat", Sans-serif;font-size:18px;font-weight:600;}body .wcf-offcanvas-gl-style .offcanvas__contact li a{color:#1E1E1E;}body .wcf-offcanvas-gl-style .offcanvas__contact li span{color:#1E1E1E;}body .wcf-offcanvas-gl-style .offcanvas__contact li a,body .wcf-offcanvas-gl-style .offcanvas__contact li span,body .wcf-offcanvas-gl-style .offcanvas-6__meta li,.wcf-offcanvas-gl-style .offcanvas-4__meta li,body .wcf-offcanvas-gl-style .offcanvas-3__meta li{font-family:"Montserrat", Sans-serif;font-size:16px;font-weight:400;}.wcf-offcanvas-gl-style .offcanvas__footer-2 p{color:#000000;font-family:"Montserrat", Sans-serif;}.wcf-offcanvas-gl-style .offcanvas__footer-2 p a{color:#FF0000;}.wcf-offcanvas-gl-style .offcanvas__footer-2 form button{color:#000000;}.wcf-offcanvas-gl-style .offcanvas__footer-2 .default-search__again-form form input{color:#000000;border-color:#000000;}.wcf-offcanvas-gl-style .offcanvas__footer-2 .default-search__again-form form input::placeholder{color:#000000;}.wcf-offcanvas-gl-style .offcanvas__footer-2 .default-search__again-form form input::-ms-input-placeholder{color:#000000;}.wcf-offcanvas-gl-style .offcanvas__lang .language li a{color:#0E0E0E;font-family:"Montserrat", Sans-serif;}.wcf-offcanvas-gl-style .offcanvas__lang .language li a::after{background-color:#0E0E0E;}body:not(.rtl) .elementor-8648 .elementor-element.elementor-element-459600b{left:0px;}body.rtl .elementor-8648 .elementor-element.elementor-element-459600b{right:0px;}.elementor-8648 .elementor-element.elementor-element-459600b{top:0px;}@media(min-width:768px){.elementor-8648 .elementor-element.elementor-element-0f475f2{--content-width:1720px;}.elementor-8648 .elementor-element.elementor-element-b8e00ec{--width:10%;}.elementor-8648 .elementor-element.elementor-element-3573b12{--width:80%;}.elementor-8648 .elementor-element.elementor-element-8b779ac{--width:10%;}}@media(max-width:1024px) and (min-width:768px){.elementor-8648 .elementor-element.elementor-element-8b779ac{--width:20%;}}@media(max-width:880px) and (min-width:768px){.elementor-8648 .elementor-element.elementor-element-b8e00ec{--width:20%;}.elementor-8648 .elementor-element.elementor-element-3573b12{--width:60%;}.elementor-8648 .elementor-element.elementor-element-8b779ac{--width:20%;}}@media(max-width:1366px){.elementor-8648 .elementor-element.elementor-element-b8e00ec{--justify-content:center;}}@media(max-width:1024px){.elementor-8648 .elementor-element.elementor-element-0f475f2{--padding-top:25px;--padding-bottom:0px;--padding-left:20px;--padding-right:20px;}.elementor-8648 .elementor-element.elementor-element-b8e00ec{--justify-content:center;}.elementor-8648 .elementor-element.elementor-element-3573b12{--align-items:flex-end;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-8648 .elementor-element.elementor-element-3573b12.e-con{--align-self:flex-end;}body .offcanvas__area-2 .mean-container .mean-nav ul li a{font-size:32px;}}@media(max-width:880px){.elementor-8648 .elementor-element.elementor-element-0f475f2{--padding-top:20px;--padding-bottom:0px;--padding-left:20px;--padding-right:20px;}body .offcanvas__area-2 .mean-container .mean-nav ul li a{font-size:30px;}}@media(max-width:767px){.elementor-8648 .elementor-element.elementor-element-0f475f2{--justify-content:space-evenly;--padding-top:15px;--padding-bottom:0px;--padding-left:15px;--padding-right:15px;}.elementor-8648 .elementor-element.elementor-element-b8e00ec{--width:40%;}.elementor-8648 .elementor-element.elementor-element-3573b12{--width:20%;}.elementor-8648 .elementor-element.elementor-element-8b779ac{--width:40%;}.offcanvas__menu-2 li a{padding:20px 20px 20px 20px !important;}body .offcanvas__area-2 .mean-container .mean-nav ul li a.mean-expand{height:45px;}body .wcf-offcanvas-gl-style .offcanvas__left-2{display:none;}}/* Start custom CSS for wcf--offcanvas-menu, class: .elementor-element-c638dd2 */@media(max-width:767px){ .offcanvas__right-2 { padding: 30px 0 30px !important; 
+    } 
+}/* End custom CSS */</style>		<div data-elementor-type="wp-post" data-elementor-id="8648" class="elementor elementor-8648">
+				<div class="elementor-element elementor-element-0f475f2 e-flex e-con-boxed e-con e-parent" data-id="0f475f2" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-b8e00ec e-con-full e-flex e-con e-child" data-id="b8e00ec" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-1955bb5 elementor-widget elementor-widget-wcf--site-logo" data-id="1955bb5" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--site-logo.default">
+				<div class="elementor-widget-container">
+										<div class="elementor-image">
+															<a href="https://brandtalkindia.com/"						aria-label="Site Logo">
+										<img width="4880" height="1330" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/06/BRAND-TALK-black-e1731362613772.png.webp" class="attachment-full size-full wp-image-16288" alt="" srcset="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/06/BRAND-TALK-black-e1731362613772.png.webp 4880w,  https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/06/BRAND-TALK-black-e1731362613772-300x82.png.webp 300w,  https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/06/BRAND-TALK-black-e1731362613772-1024x279.png.webp 1024w,  https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/06/BRAND-TALK-black-e1731362613772-768x209.png.webp 768w,  https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/06/BRAND-TALK-black-e1731362613772-1536x419.png.webp 1536w,  https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/06/BRAND-TALK-black-e1731362613772-2048x558.png.webp 2048w" sizes="(max-width: 4880px) 100vw, 4880px" />										</a>
+																		</div>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-3573b12 e-con-full elementor-hidden-tablet elementor-hidden-mobile_extra elementor-hidden-mobile e-flex e-con e-child" data-id="3573b12" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-1448a3c elementor-widget elementor-widget-wcf--nav-menu" data-id="1448a3c" data-element_type="widget" data-settings="{&quot;mobile_menu_breakpoint&quot;:&quot;mobile&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--nav-menu.default">
+				<div class="elementor-widget-container">
+								<style>
+				.wcf__nav-menu {
+					display: none;
+				}
+				.wcf__nav-menu svg {
+					width: 1em;
+					height: 1em;
+				}
+				.wcf__nav-menu .wcf-submenu-indicator {
+					display: inline-flex;
+					justify-content: center;
+					align-items: center;
+					margin-left: auto;
+					padding-left: 5px;
+				}
+				.wcf__nav-menu .wcf-menu-badge {
+					display: none;
+					font-size: 12px;
+					font-weight: 500;
+					line-height: 1;
+					position: absolute;
+					right: 15px;
+					padding: 5px 10px;
+					border-radius: 5px;
+					background-color: var(--badge-bg);
+					box-shadow: 0 2px 5px 2px rgba(0, 0, 0, 0.1);
+					margin-top: -22px;
+				}
+				.wcf__nav-menu .wcf-menu-badge:after {
+					content: "";
+					position: absolute;
+					top: 100%;
+					left: 50%;
+					transform: translateX(-50%);
+					border: 5px solid var(--badge-bg);
+					border-bottom-color: transparent !important;
+					border-inline-end-color: transparent !important;
+					border-inline-end-width: 7px;
+					border-inline-start-width: 0;
+				}
+				.wcf__nav-menu .wcf-menu-hamburger {
+					margin-left: auto;
+					cursor: pointer;
+					font-size: 25px;
+					padding: 4px 8px;
+					border: 1px solid #dee1e7;
+					outline: 0;
+					background: 0 0;
+					line-height: 1;
+					display: inline-flex;
+					align-items: center;
+					justify-content: center;
+				}
+				.wcf__nav-menu.mobile-menu-active {
+					display: block;
+				}
+				.wcf__nav-menu.mobile-menu-active .wcf-submenu-indicator {
+					padding: 8px 10px;
+					margin: -8px -10px -8px auto;
+				}
+				.wcf__nav-menu.mobile-menu-active .wcf-menu-hamburger {
+					display: inline-block;
+				}
+				.wcf__nav-menu.mobile-menu-active .wcf-menu-close {
+					align-self: flex-end;
+					margin: 10px 10px 10px auto;
+					padding: 8px 10px;
+					border: 1px solid #555;
+					outline: 0;
+					background: 0 0;
+					font-size: 15px;
+					line-height: 1;
+					cursor: pointer;
+					display: inline-flex;
+					align-items: center;
+					justify-content: center;
+					border-radius: 50%;
+					min-width: 40px;
+					min-height: 40px;
+				}
+				.wcf__nav-menu.mobile-menu-active .wcf-menu-overlay {
+					position: fixed;
+					top: 0;
+					left: 0;
+					z-index: 1000;
+					background-color: rgba(0, 0, 0, 0.5);
+					height: 100%;
+					width: 100%;
+					transition: 0.4s;
+					opacity: 0;
+					visibility: hidden;
+					pointer-events: none; 
+				}
+				.wcf__nav-menu.mobile-menu-active.wcf-nav-is-toggled .wcf-nav-menu-container {
+					transform: translateX(0);
+					opacity: 1;            
+					visibility: visible;   
+					pointer-events: auto;  
+				}
+				.wcf__nav-menu.mobile-menu-active.wcf-nav-is-toggled .wcf-menu-overlay {
+					opacity: 1;
+					visibility: visible;
+					pointer-events: auto;  
+				}
+				.wcf__nav-menu.mobile-menu-active .wcf-nav-menu-container {
+					display: flex;
+					flex-direction: column;
+					position: fixed;
+					z-index: 1001;
+					top: 0;
+					bottom: 0;
+					width: 250px;
+					background-color: #fff;
+					overflow-y: auto;
+					overflow-x: hidden;
+					-webkit-overflow-scrolling: touch;
+					transition: 0.45s;              
+					height: 100dvh;             
+					max-height: 100dvh;          
+					opacity: 0;                  
+					visibility: hidden;          
+					pointer-events: none;
+					transform: translateX(-100%);
+					left: 0;       
+				}
+				.wcf__nav-menu.mobile-menu-active .wcf-nav-menu-container .wcf-nav-menu-nav {
+					flex: 0 0 100%;
+					padding: 0;
+					margin: 0;
+					order: 1;
+				}
+				.wcf__nav-menu.mobile-menu-active .menu-item {
+					list-style: none;
+				}
+				.wcf__nav-menu.mobile-menu-active .menu-item:not(:last-child) a {
+					border-bottom: solid 1px #dee1e7;
+				}
+				.wcf__nav-menu.mobile-menu-active .menu-item a {
+					text-decoration: none;
+					display: flex;
+					padding: 0.5em 1em;
+					font-size: 1rem;
+					line-height: 1.5em;
+					transition: 0.4s;
+				}
+				.wcf__nav-menu.mobile-menu-active .menu-item-has-children .sub-menu {
+					position: absolute;
+					top: 0;
+					left: 0;
+					width: 100%;
+					height: 100%;
+					background: #fff;
+					transform: translateX(100%);
+					transition: 0.3s;
+					visibility: hidden;
+					padding: 0;
+					margin: 0;
+					flex: 0 0 100%;
+				}
+				.wcf__nav-menu.mobile-menu-active .menu-item-has-children .sub-menu .nav-back-link {
+					display: flex;
+					align-items: center;
+					background-color: #064af3;
+					color: #fff;
+					border: none !important;
+				}
+				.wcf__nav-menu.mobile-menu-active .menu-item-has-children.active > .sub-menu {
+					transform: translateX(0);
+					visibility: visible;
+				}
+				.wcf__nav-menu.mobile-menu-active .wcf-mega-menu .sub-menu {
+					display: none;
+				}
+				.wcf__nav-menu.mobile-menu-active .wcf-mega-menu .wcf-mega-menu-panel {
+					display: none;
+					max-width: 100% !important;
+					transition: 0.3s;
+					opacity: 0;
+					visibility: hidden;
+				}
+				.wcf__nav-menu.mobile-menu-active .wcf-mega-menu.active > .wcf-mega-menu-panel {
+					display: block;
+					opacity: 1;
+					visibility: visible;
+				}
+				.wcf__nav-menu.mobile-menu-active .wcf-mega-menu.mobile-wp-submenu .wcf-mega-menu-panel {
+					display: none !important;
+				}
+				.wcf__nav-menu.mobile-menu-active .wcf-mega-menu.mobile-wp-submenu .sub-menu {
+					display: block;
+				}
+				.wcf__nav-menu.mobile-menu-active.mobile-menu-right .wcf-nav-menu-container {
+					// transform: translateX(100%);
+					right: 0;
+					left: auto; 
+					transform: translateX(0);
+				}
+				.wcf__nav-menu.mobile-menu-active.mobile-menu-left .wcf-nav-menu-container {
+					// transform: translateX(-100%);
+					left: 0; 
+					transform: translateX(0);
+				}
+				.wcf__nav-menu.desktop-menu-active {
+					display: block;
+				}
+				.wcf__nav-menu.desktop-menu-active .wcf-menu-close,
+				.wcf__nav-menu.desktop-menu-active .wcf-menu-hamburger {
+					display: none;
+				}
+				.wcf__nav-menu.desktop-menu-active .wcf-menu-badge {
+					display: block;
+				}
+				.wcf__nav-menu.desktop-menu-active .wcf-nav-menu-nav {
+					display: flex;
+					flex-wrap: wrap;
+					margin: 0;
+					padding: 0;
+				}
+				.wcf__nav-menu.desktop-menu-active .wcf-nav-menu-nav.menu-layout-vertical {
+					flex-direction: column;
+				}
+				.wcf__nav-menu.desktop-menu-active .wcf-nav-menu-nav.menu-layout-vertical .menu-item-has-children .sub-menu,
+				.wcf__nav-menu.desktop-menu-active .wcf-nav-menu-nav.menu-layout-vertical .wcf-mega-menu .wcf-mega-menu-panel {
+					left: 100%;
+					top: auto;
+				}
+				.wcf__nav-menu.desktop-menu-active .menu-item {
+					list-style: none;
+					position: relative;
+					white-space: nowrap;
+				}
+				.wcf__nav-menu.desktop-menu-active .menu-item a {
+					position: relative;
+					text-decoration: none;
+					display: flex;
+					padding: 0.5em 1em;
+					transition: 0.4s;
+					color: #1c1d20;
+					fill: #1c1d20;
+				}
+				.wcf__nav-menu.desktop-menu-active .menu-item a:after {
+					content: "";
+					position: absolute;
+					left: 0;
+					transition: transform 0.25s ease-out;
+					transform: scaleX(0);
+					transform-origin: bottom right;
+					height: 2px;
+					width: 100%;
+					background-color: #3f444b;
+					z-index: 2;
+				}
+				.wcf__nav-menu.desktop-menu-active .menu-item-has-children .sub-menu {
+					position: absolute;
+					top: 100%;
+					left: 0;
+					transform: translateY(-10px);
+					background: #fff;
+					transition: 0.3s;
+					padding: 0;
+					margin: 0;
+					box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+					min-width: 12em;
+					z-index: 99;
+					opacity: 0;
+					visibility: hidden;
+				}
+				.wcf__nav-menu.desktop-menu-active .menu-item-has-children .sub-menu a {
+					border-top: solid 1px #dee1e7;
+				}
+				.wcf__nav-menu.desktop-menu-active .menu-item-has-children .sub-menu .sub-menu {
+					top: 0;
+					left: 100%;
+				}
+				.wcf__nav-menu.desktop-menu-active .menu-item-has-children:not(.wcf-mega-menu):hover > .sub-menu {
+					transform: translateY(0);
+					opacity: 1;
+					visibility: visible;
+				}
+				.wcf__nav-menu.desktop-menu-active .wcf-mega-menu.mega-position-static {
+					position: static !important;
+				}
+				.wcf__nav-menu.desktop-menu-active .wcf-mega-menu .wcf-mega-menu-panel {
+					position: absolute;
+					top: 100%;
+					left: 0;
+					transform: translateY(-10px);
+					transition: 0.3s;
+					padding: 0;
+					margin: 0;
+					min-width: 12em;
+					z-index: 99;
+					opacity: 0;
+					visibility: hidden;
+				}
+				.wcf__nav-menu.desktop-menu-active .wcf-mega-menu:hover > .wcf-mega-menu-panel {
+					transform: translateY(0);
+					opacity: 1;
+					visibility: visible;
+				}
+				.wcf__nav-menu.desktop-menu-active.hover-pointer-dot a:after {
+					width: 6px;
+					height: 6px;
+					border-radius: 100px;
+					bottom: 0;
+					left: 50%;
+					transform: translateX(-50%) scale(0);
+					transform-origin: center;
+				}
+				.wcf__nav-menu.desktop-menu-active.hover-pointer-dot a:hover:after {
+					transform: translateX(-50%) scale(1);
+				}
+				.wcf__nav-menu.desktop-menu-active.hover-pointer-underline a:after {
+					bottom: 0;
+				}
+				.wcf__nav-menu.desktop-menu-active.hover-pointer-underline a:hover:after {
+					transform: scaleX(1);
+					transform-origin: bottom left;
+				}
+				.wcf__nav-menu.desktop-menu-active.hover-pointer-overline a:after {
+					top: 0;
+				}
+				.wcf__nav-menu.desktop-menu-active.hover-pointer-overline a:hover:after {
+					transform: scaleX(1);
+					transform-origin: bottom left;
+				}
+				.wcf__nav-menu.desktop-menu-active.hover-pointer-line-through a:after {
+					top: 50%;
+					transform: translateY(-50%) scaleX(0);
+				}
+				.wcf__nav-menu.desktop-menu-active.hover-pointer-line-through a:hover:after {
+					transform: translateY(-50%) scaleX(1);
+					transform-origin: bottom left;
+				}
+				.wcf__nav-menu.desktop-menu-active.hover-pointer-flip a .menu-text {
+					position: relative;
+					transition: transform 0.3s;
+					transform-origin: 50% 0;
+					transform-style: preserve-3d;
+				}
+				.wcf__nav-menu.desktop-menu-active.hover-pointer-flip a .menu-text:before {
+					position: absolute;
+					top: 100%;
+					left: 0;
+					width: 100%;
+					height: 100%;
+					content: attr(data-text);
+					transform: rotateX(-90deg);
+					transform-origin: 50% 0;
+					text-align: center;
+				}
+				.wcf__nav-menu.desktop-menu-active.hover-pointer-flip a:hover .menu-text {
+					transform: rotateX(90deg) translateY(-12px);
+				}
+
+			</style>
+		        <div class="mobile-sub-back" style="display: none">
+			<svg aria-hidden="true" class="e-font-icon-svg e-fas-arrow-left" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M257.5 445.1l-22.2 22.2c-9.4 9.4-24.6 9.4-33.9 0L7 273c-9.4-9.4-9.4-24.6 0-33.9L201.4 44.7c9.4-9.4 24.6-9.4 33.9 0l22.2 22.2c9.5 9.5 9.3 25-.4 34.3L136.6 216H424c13.3 0 24 10.7 24 24v32c0 13.3-10.7 24-24 24H136.6l120.5 114.8c9.8 9.3 10 24.8.4 34.3z"></path></svg>			Back        </div>
+        <div class="wcf__nav-menu mobile-menu-active mobile-menu-right hover-pointer-">
+            <button class="wcf-menu-hamburger" type="button" aria-label="hamburger-icon">
+	            <svg aria-hidden="true" class="e-font-icon-svg e-fas-bars" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"></path></svg>            </button>
+			<div class="wcf-nav-menu-container"><ul id="menu-custom-global-menu" class="wcf-nav-menu-nav menu-layout-horizontal"><li id="menu-item-15987" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-15987"><a href="/" aria-current="page" class="wcf-nav-item">Home</a></li>
+<li id="menu-item-15990" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-15990"><a href="https://brandtalkindia.com/about-us/" class="wcf-nav-item">About Us</a></li>
+<li id="menu-item-16203" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-16203"><a href="https://brandtalkindia.com/OurWork/" class="wcf-nav-item">Work</a></li>
+<li id="menu-item-16936" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-16936"><a href="https://brandtalkindia.com/awards/" class="wcf-nav-item">Awards</a></li>
+<li id="menu-item-16148" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-16148"><a href="https://brandtalkindia.com/contact-us/" class="wcf-nav-item">Contact Us</a></li>
+<li id="menu-item-15991" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-15991"><a href="https://brandtalkindia.com/careers/" class="wcf-nav-item">Careers</a></li>
+</ul><button class="wcf-menu-close" type="button"><svg aria-hidden="true" class="e-font-icon-svg e-fas-times" viewBox="0 0 352 512" xmlns="http://www.w3.org/2000/svg"><path d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg></button></div>            <div class="wcf-menu-overlay"></div>
+		</div>
+	
+		            <script type="text/javascript">
+				                (function () {
+                    const windowWidth = window.innerWidth;
+                    const menu = document.querySelector('[data-id="1448a3c"] .wcf__nav-menu');
+
+                    //desktop menu active
+                    if (windowWidth > 767) {
+                        menu.classList.remove('mobile-menu-active');
+                        menu.classList.add('desktop-menu-active');
+                    }
+                })();
+            </script>
+		
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-8b779ac e-con-full e-flex e-con e-child" data-id="8b779ac" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-c638dd2 offcanvasm elementor-widget elementor-widget-wcf--offcanvas-menu" data-id="c638dd2" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--offcanvas-menu.default">
+				<div class="elementor-widget-container">
+												
+<!-- Offcanves start -->
+    <div class="open-offcanvas wcf--info-animated-offcanvas"
+         data-content_source="preset"
+         data-preset="two">
+                                    <img src="https://brandtalkindia.com/wp-content/plugins/arolax-essential/assets/images/bars/hamburger-icon-7.png" alt="Offcanvas Menu Open">
+                                        </div>
+
+    <div class="wcf-element-transfer-to-body wcf-offcanvas-gl-style offcanvas__area-2">
+        <div class="offcanvas__inner-2">
+            <div class="offcanvas__left-2">
+                                    <div class="offcanvas__logo-2">
+                        <a href="https://brandtalkindia.com/"><img
+                                    src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/06/BRAND-TALK-black-e1731362613772.png.webp" alt="Logo"></a>
+                    </div>
+                                                    <ul class="offcanvas__contact">
+                                                    <li>
+                                <p>Email</p>
+                                                                    <a href="mailto:hello@brandtalkindia.com">hello@brandtalkindia.com</a>
+                                                                                                                            </li>
+                                                    <li>
+                                <p>Address</p>
+                                                                                                                                    <span>New Delhi, India</span>
+                                                            </li>
+                                            </ul>
+                                <div class="offcanvas__footer-2">
+                    <p>© All Rights Reserved <br />by <a href="https://brandtalkindia.com/" target="_blank" rel="noopener">Brand Talk India</a></p>
+                    
+		    <div class="default-search__again-form">
+			<form  method="get" action="https://brandtalkindia.com/" class="joya-search-form">
+			    <input name="s" type="text" value=""  placeholder="Search here">
+				<button aria-label="Search Button"><i class="icon-wcf-search"></i></button>
+			</form></div>                </div>
+            </div>
+            <div class="offcanvas__right-2">
+                <div class="offcanvas__lang">
+                                            <ul class="language">
+                                                            <li>
+                                    <a href=""></a>
+                                </li>
+                                                    </ul>
+                                        <div class="offcanvas-close__button-wrapper offcanvas__close-2 offcanvas--close--button-js">
+                        <button class="text-close-button">
+                                                            <span></span>
+                                <span></span>
+                                                    </button>
+                    </div>
+                </div>
+                <div class="offcanvas__menu-2-wrapper">
+                    <nav class="offcanvas__menu-2"><ul id="menu-custom-global-menu-1" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-15987 nav-item active"><a href="/" class="nav-link active"><span class="ha-nav-link">Home</span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-15990 nav-item"><a href="https://brandtalkindia.com/about-us/" class="nav-link"><span class="ha-nav-link">About Us</span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-16203 nav-item"><a href="https://brandtalkindia.com/OurWork/" class="nav-link"><span class="ha-nav-link">Work</span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-16936 nav-item"><a href="https://brandtalkindia.com/awards/" class="nav-link"><span class="ha-nav-link">Awards</span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-16148 nav-item"><a href="https://brandtalkindia.com/contact-us/" class="nav-link"><span class="ha-nav-link">Contact Us</span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-15991 nav-item"><a href="https://brandtalkindia.com/careers/" class="nav-link"><span class="ha-nav-link">Careers</span></a></li>
+</ul></nav>                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Offcanves end -->
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-459600b elementor-absolute elementor-widget elementor-widget-html" data-id="459600b" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $(function() {
+  $('.text-close-button').hover(function() {
+    $('.text-close-button span').css('background', 'red');
+  }, function() {
+    // on mouseout, reset the background colour
+    $('.text-close-button span').css('background', 'white');
+  });
+});
+</script>				</div>
+				</div>
+				</div>
+					</div>
+				</div>
+				</div>
+					<div data-elementor-type="wp-page" data-elementor-id="17196" class="elementor elementor-17196">
+				<div class="elementor-element elementor-element-bc96a54 e-flex e-con-boxed e-con e-parent" data-id="bc96a54" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf_enable_pin_area&quot;:&quot;yes&quot;,&quot;wcf_pin_area_start&quot;:&quot;bottom bottom&quot;,&quot;wcf-animation&quot;:&quot;none&quot;,&quot;wcf_pin_area_end&quot;:&quot;bottom top&quot;,&quot;wcf_pin_breakpoint&quot;:&quot;mobile&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-eab9295 elementor-widget elementor-widget-video" data-id="eab9295" data-element_type="widget" data-settings="{&quot;video_type&quot;:&quot;hosted&quot;,&quot;autoplay&quot;:&quot;yes&quot;,&quot;play_on_mobile&quot;:&quot;yes&quot;,&quot;loop&quot;:&quot;yes&quot;,&quot;mute&quot;:&quot;yes&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="video.default">
+				<div class="elementor-widget-container">
+							<div class="e-hosted-video elementor-wrapper elementor-open-inline">
+					<video class="elementor-video" src="https://brandtalkindia.com/wp-content/uploads/2025/05/web-video-more-compressed.webm" autoplay="" loop="" muted="muted" playsinline="" controlsList="nodownload"></video>
+				</div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-6409951 e-con-full hide e-flex e-con e-child" data-id="6409951" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}">
+		<div class="elementor-element elementor-element-7ae63ac e-con-full e-flex e-con e-child" data-id="7ae63ac" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+		<div class="elementor-element elementor-element-8e2d212 e-con-full e-flex e-con e-child" data-id="8e2d212" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}">
+		<div class="elementor-element elementor-element-414f516 e-con-full e-flex e-con e-child" data-id="414f516" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;video&quot;,&quot;background_video_link&quot;:&quot;https:\/\/brandtalkindia.com\/wp-content\/uploads\/2024\/11\/Anniversary.mp4&quot;,&quot;background_play_on_mobile&quot;:&quot;yes&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}">
+		<div class="elementor-background-video-container" aria-hidden="true">
+							<video class="elementor-background-video-hosted" autoplay muted playsinline loop></video>
+					</div><div class="elementor-element elementor-element-f803f66 e-flex e-con-boxed e-con e-child" data-id="f803f66" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-07be337 wcf-t-animation-none elementor-widget elementor-widget-wcf--title" data-id="07be337" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;none&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h2 class="wcf--title">2018, 2023</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-9e5c66c elementor-view-stacked elementor-shape-circle elementor-widget elementor-widget-icon" data-id="9e5c66c" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<a class="elementor-icon" href="#">
+			<i aria-hidden="true" class="arolax-theme arolax-wcf-icon icon-wcf-arrow-up1"></i>			</a>
+		</div>
+						</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-21f25b7 elementor-widget elementor-widget-wcf--floating-elements" data-id="21f25b7" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;fade&quot;,&quot;delay&quot;:0.7,&quot;fade-from&quot;:&quot;in&quot;,&quot;on-scroll&quot;:1,&quot;data-duration&quot;:1.5,&quot;ease&quot;:&quot;power2.out&quot;,&quot;fade-offset&quot;:50}" data-widget_type="wcf--floating-elements.default">
+				<div class="elementor-widget-container">
+							<div class="wcf--floating-elements">
+			                <div class="floating-element wcf-live-anim-spin elementor-repeater-item-38c72c3">
+					<img decoding="async" src="" alt="" />				</div>
+						</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-a08dac3 elementor-widget elementor-widget-spacer" data-id="a08dac3" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-3fc6133 wcf-t-animation-text_reveal elementor-widget elementor-widget-wcf--title" data-id="3fc6133" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;text_reveal&quot;,&quot;text_delay&quot;:0.15,&quot;text_duration&quot;:1,&quot;text_stagger&quot;:0.02,&quot;text_on_scroll&quot;:&quot;yes&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h2 class="wcf--title">Award winning</br>
+agency</h2>				</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-b78a70e elementor-widget elementor-widget-spacer" data-id="b78a70e" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-f10afcf e-con-full e-flex e-con e-child" data-id="f10afcf" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}">
+		<div class="elementor-element elementor-element-19d4a8b e-flex e-con-boxed e-con e-child" data-id="19d4a8b" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-a55e209 elementor-widget__width-initial wcf-t-animation-text_reveal elementor-widget elementor-widget-wcf--title" data-id="a55e209" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;text_reveal&quot;,&quot;text_duration&quot;:1.2,&quot;text_stagger&quot;:0.03,&quot;text_delay&quot;:0.15,&quot;text_on_scroll&quot;:&quot;yes&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h2 class="wcf--title">Blend 
+Commercialism with <br>
+Creativity.
+</h2>				</div>
+				</div>
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-1274c75 elementor-widget elementor-widget-spacer" data-id="1274c75" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-db99e0d elementor-view-framed elementor-shape-square elementor-widget__width-initial elementor-widget elementor-widget-icon" data-id="db99e0d" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="icon.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-icon-wrapper">
+			<a class="elementor-icon" href="#">
+						</a>
+		</div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-30a523f e-con-full elementor-hidden-mobile social-wrapper e-flex e-con e-child" data-id="30a523f" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;position&quot;:&quot;absolute&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-a450009 e-transform wcf-t-animation-none elementor-widget elementor-widget-wcf--title" data-id="a450009" data-element_type="widget" data-settings="{&quot;_transform_rotateZ_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-90,&quot;sizes&quot;:[]},&quot;wcf_text_animation&quot;:&quot;none&quot;,&quot;wcf-animation&quot;:&quot;none&quot;,&quot;_transform_rotateZ_effect_widescreen&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_laptop&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_tablet&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_mobile&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h2 class="wcf--title">Follow</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-b742704 elementor-widget__width-initial elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="b742704" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-ad4b877 elementor-widget elementor-widget-wcf--social-icons" data-id="ad4b877" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--social-icons.default">
+				<div class="elementor-widget-container">
+							<div class="wcf--social-icons">
+			<ul>
+									<li>
+						<a class="elementor-icon wcf-social-icon social-icon- elementor-animation-grow elementor-repeater-item-0fdab10" href="#" target="_blank">
+							<span class="elementor-screen-only">Facebook-f</span>
+							<svg class="e-font-icon-svg e-fab-facebook-f" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path></svg>						</a>
+					</li>
+										<li>
+						<a class="elementor-icon wcf-social-icon social-icon- elementor-animation-grow elementor-repeater-item-bb27336" href="#" target="_blank">
+							<span class="elementor-screen-only">Twitter</span>
+							<svg class="e-font-icon-svg e-fab-twitter" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"></path></svg>						</a>
+					</li>
+										<li>
+						<a class="elementor-icon wcf-social-icon social-icon- elementor-animation-grow elementor-repeater-item-7c08059" href="https://instagram.com/" target="_blank">
+							<span class="elementor-screen-only">Instagram</span>
+							<svg class="e-font-icon-svg e-fab-instagram" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg>						</a>
+					</li>
+										<li>
+						<a class="elementor-icon wcf-social-icon social-icon- elementor-animation-grow elementor-repeater-item-4f0780a" href="#" target="_blank">
+							<span class="elementor-screen-only">Linkedin</span>
+							<svg class="e-font-icon-svg e-fab-linkedin" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg>						</a>
+					</li>
+								</ul>
+		</div>
+						</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-5508a89 hero-big-image elementor-widget elementor-widget-wcf--floating-elements" data-id="5508a89" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--floating-elements.default">
+				<div class="elementor-widget-container">
+							<div class="wcf--floating-elements">
+			                <div class="floating-element wcf-live-anim- elementor-repeater-item-7d4f306">
+					<img decoding="async" src="" alt="" />				</div>
+						</div>
+						</div>
+				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-f3d49ef e-con-full hide e-flex e-con e-child" data-id="f3d49ef" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+		<div class="elementor-element elementor-element-9108cea e-con-full e-flex e-con e-child" data-id="9108cea" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-f80a2ba elementor-widget elementor-widget-video" data-id="f80a2ba" data-element_type="widget" data-settings="{&quot;video_type&quot;:&quot;hosted&quot;,&quot;controls&quot;:&quot;yes&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="video.default">
+				<div class="elementor-widget-container">
+							<div class="e-hosted-video elementor-wrapper elementor-open-inline">
+					<video class="elementor-video" src="https://brandtalkindia.com/wp-content/uploads/2024/11/Anniversary.mp4" controls="" preload="metadata" controlsList="nodownload" poster="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/12/Screenshot-2024-12-05-at-6.54.05 PM.png.webp"></video>
+				</div>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-00493af e-con-full e-flex e-con e-child" data-id="00493af" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-2e2e525 wcf-t-animation-char elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-wcf--title" data-id="2e2e525" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;char&quot;,&quot;wcf_text_animation_editor&quot;:&quot;yes&quot;,&quot;text_delay&quot;:0.15,&quot;text_duration&quot;:1,&quot;text_stagger&quot;:0.02,&quot;text_on_scroll&quot;:&quot;yes&quot;,&quot;text_translate_x&quot;:20,&quot;text_translate_y&quot;:0,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h1 class="wcf--title">Where Imagination collides with strategy</h1>				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-9804550 e-con-full hide e-flex e-con e-child" data-id="9804550" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-49a9b82 hide elementor-invisible elementor-widget elementor-widget-video" data-id="49a9b82" data-element_type="widget" data-settings="{&quot;video_type&quot;:&quot;hosted&quot;,&quot;autoplay&quot;:&quot;yes&quot;,&quot;play_on_mobile&quot;:&quot;yes&quot;,&quot;mute&quot;:&quot;yes&quot;,&quot;loop&quot;:&quot;yes&quot;,&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="video.default">
+				<div class="elementor-widget-container">
+							<div class="e-hosted-video elementor-wrapper elementor-open-inline">
+					<video class="elementor-video" src="https://brandtalkindia.com/wp-content/uploads/2024/11/Anniversary.mp4" autoplay="" loop="" muted="muted" playsinline="" controlsList="nodownload"></video>
+				</div>
+						</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-a4b0722 wcf-t-animation-text_move e-transform hide elementor-invisible elementor-widget elementor-widget-wcf--title" data-id="a4b0722" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;text_move&quot;,&quot;wcf_text_animation_editor&quot;:&quot;yes&quot;,&quot;text_transform_origin&quot;:&quot;top center -50&quot;,&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;_transform_translateY_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-176,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:0,&quot;sizes&quot;:[]},&quot;text_delay&quot;:0.15,&quot;text_duration&quot;:1,&quot;text_stagger&quot;:0.02,&quot;text_on_scroll&quot;:&quot;yes&quot;,&quot;text_rotation_di&quot;:&quot;x&quot;,&quot;text_rotation&quot;:&quot;-80&quot;,&quot;wcf-animation&quot;:&quot;none&quot;,&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h2 class="wcf--title">—Your brand’s next chapter begins here.</h2>				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-d5fbed2 e-flex e-con-boxed e-con e-parent" data-id="d5fbed2" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf_enable_pin_area&quot;:&quot;yes&quot;,&quot;wcf_pin_area_start&quot;:&quot;bottom bottom&quot;,&quot;wcf-animation&quot;:&quot;none&quot;,&quot;wcf_pin_area_end&quot;:&quot;bottom top&quot;,&quot;wcf_pin_breakpoint&quot;:&quot;mobile&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-ccb1bb9 e-con-full center e-flex e-con e-child" data-id="ccb1bb9" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-638faaf wcf-t-animation-char elementor-widget elementor-widget-wcf--title" data-id="638faaf" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;char&quot;,&quot;wcf_text_animation_editor&quot;:&quot;yes&quot;,&quot;text_delay&quot;:0.15,&quot;text_duration&quot;:1,&quot;text_stagger&quot;:0.02,&quot;text_on_scroll&quot;:&quot;yes&quot;,&quot;text_translate_x&quot;:20,&quot;text_translate_y&quot;:0,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h1 class="wcf--title">One Stop</br>Shop For</br>M<span class="a">a</span>rketing</h1>				</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-8afebd6 e-flex e-con-boxed e-con e-parent" data-id="8afebd6" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf_enable_pin_area&quot;:&quot;yes&quot;,&quot;wcf_pin_area_start&quot;:&quot;bottom bottom&quot;,&quot;wcf-animation&quot;:&quot;none&quot;,&quot;wcf_pin_area_end&quot;:&quot;bottom top&quot;,&quot;wcf_pin_breakpoint&quot;:&quot;mobile&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-737cf35 wcf-t-animation-char elementor-widget elementor-widget-wcf--title" data-id="737cf35" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;char&quot;,&quot;text_duration&quot;:1.5,&quot;text_stagger&quot;:0.05,&quot;text_translate_x&quot;:120,&quot;wcf_text_animation_editor&quot;:&quot;yes&quot;,&quot;text_delay&quot;:0.15,&quot;text_on_scroll&quot;:&quot;yes&quot;,&quot;text_translate_y&quot;:0,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h1 class="wcf--title">Our Services</h1>				</div>
+				</div>
+		<div class="elementor-element elementor-element-e981878 e-con-full zoom e-flex e-con e-child" data-id="e981878" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-488b6c3 title-position-after serviceslider elementor-widget elementor-widget-wcf--advance-slider" data-id="488b6c3" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--advance-slider.default">
+				<div class="elementor-widget-container">
+					        <div class="advance_slider_wrapper" slider-type="shaders" data-settings="{&quot;speed&quot;:1000,&quot;effect&quot;:&quot;gl&quot;,&quot;gl&quot;:{&quot;shader&quot;:&quot;random&quot;},&quot;mousewheel&quot;:{&quot;releaseOnEdges&quot;:true},&quot;navigation&quot;:{&quot;nextEl&quot;:&quot;.elementor-element-488b6c3 .wcf-arrow-next&quot;,&quot;prevEl&quot;:&quot;.elementor-element-488b6c3 .wcf-arrow-prev&quot;},&quot;pagination&quot;:{&quot;el&quot;:&quot;.elementor-element-488b6c3 .swiper-pagination&quot;,&quot;type&quot;:&quot;bullets&quot;,&quot;clickable&quot;:true}}">
+            <div class="swiper-gl advance_slider swiper">
+                <div class="swiper-wrapper">
+					        <div class="swiper-slide">
+            <img decoding="async" class="swiper-gl-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/04/pr-min.jpg.webp"
+                 alt="">
+
+            <div class="swiper-slide-content">
+												            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" class="swiper-gl-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/04/smm-min.jpg.webp"
+                 alt="">
+
+            <div class="swiper-slide-content">
+												            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" class="swiper-gl-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/04/digital-marketing-min.jpg.webp"
+                 alt="">
+
+            <div class="swiper-slide-content">
+												            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" class="swiper-gl-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/04/influencer-marketing-.jpg.webp"
+                 alt="">
+
+            <div class="swiper-slide-content">
+												            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" class="swiper-gl-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/04/media-contact-prog-min.jpg.webp"
+                 alt="">
+
+            <div class="swiper-slide-content">
+												            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" class="swiper-gl-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/04/events-and-collabs-min.jpg.webp"
+                 alt="">
+
+            <div class="swiper-slide-content">
+												            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" class="swiper-gl-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/04/production-min.jpg.webp"
+                 alt="">
+
+            <div class="swiper-slide-content">
+												            </div>
+        </div>
+		                </div>
+            </div>
+
+							                    <div class="ts-navigation">
+                        <div class="wcf-arrow wcf-arrow-prev" role="button" tabindex="0">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-arrow-left" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M257.5 445.1l-22.2 22.2c-9.4 9.4-24.6 9.4-33.9 0L7 273c-9.4-9.4-9.4-24.6 0-33.9L201.4 44.7c9.4-9.4 24.6-9.4 33.9 0l22.2 22.2c9.5 9.5 9.3 25-.4 34.3L136.6 216H424c13.3 0 24 10.7 24 24v32c0 13.3-10.7 24-24 24H136.6l120.5 114.8c9.8 9.3 10 24.8.4 34.3z"></path></svg>                        </div>
+                        <div class="wcf-arrow wcf-arrow-next" role="button" tabindex="0">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fas-arrow-right" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M190.5 66.9l22.2-22.2c9.4-9.4 24.6-9.4 33.9 0L441 239c9.4 9.4 9.4 24.6 0 33.9L246.6 467.3c-9.4 9.4-24.6 9.4-33.9 0l-22.2-22.2c-9.5-9.5-9.3-25 .4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z"></path></svg>                        </div>
+                    </div>
+								                    <div class="ts-pagination">
+                        <div class="swiper-pagination"></div>
+                    </div>
+							        </div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-c41142f e-con-full e-flex e-con e-parent" data-id="c41142f" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf_enable_pin_area&quot;:&quot;yes&quot;,&quot;wcf_pin_area_start&quot;:&quot;bottom bottom&quot;,&quot;wcf-animation&quot;:&quot;none&quot;,&quot;wcf_pin_area_end&quot;:&quot;bottom top&quot;,&quot;wcf_pin_breakpoint&quot;:&quot;mobile&quot;}">
+		<div class="elementor-element elementor-element-2b21222 e-con-full e-flex e-con e-child" data-id="2b21222" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-c685185 wcf-t-animation-text_invert textred elementor-widget elementor-widget-wcf--title" data-id="c685185" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;text_invert&quot;,&quot;wcf_text_animation_editor&quot;:&quot;yes&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h2 class="wcf--title">Blend commercialism with creativity.</h2>				</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-efc1b17 e-flex e-con-boxed e-con e-parent" data-id="efc1b17" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf_enable_pin_area&quot;:&quot;yes&quot;,&quot;wcf_pin_area_start&quot;:&quot;bottom bottom&quot;,&quot;wcf-animation&quot;:&quot;none&quot;,&quot;wcf_pin_area_end&quot;:&quot;bottom top&quot;,&quot;wcf_pin_breakpoint&quot;:&quot;mobile&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-ca8fde4 wcf-t-animation-char elementor-widget elementor-widget-wcf--title" data-id="ca8fde4" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;char&quot;,&quot;text_duration&quot;:1.5,&quot;text_stagger&quot;:0.05,&quot;text_translate_x&quot;:120,&quot;text_delay&quot;:0.15,&quot;text_on_scroll&quot;:&quot;yes&quot;,&quot;text_translate_y&quot;:0,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h1 class="wcf--title">Case Studies</h1>				</div>
+				</div>
+		<div class="elementor-element elementor-element-2e8e561 e-con-full e-flex e-con e-child" data-id="2e8e561" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-a8235e9 title-position-after cardsclick elementor-widget elementor-widget-wcf--advance-slider" data-id="a8235e9" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--advance-slider.default">
+				<div class="elementor-widget-container">
+					        <div class="advance_slider_wrapper" slider-type="carousel" data-settings="{&quot;autoplay&quot;:{&quot;delay&quot;:3000},&quot;loop&quot;:true,&quot;slidesPerView&quot;:&quot;3&quot;,&quot;initialSlide&quot;:5,&quot;centeredSlides&quot;:true,&quot;lazyLoadingInPrevNext&quot;:true,&quot;effect&quot;:&quot;coverflow&quot;,&quot;coverflowEffect&quot;:{&quot;rotate&quot;:0,&quot;stretch&quot;:50,&quot;depth&quot;:250,&quot;modifier&quot;:0.4,&quot;slideShadows&quot;:true},&quot;breakpoints&quot;:{&quot;767&quot;:{&quot;slidesPerView&quot;:&quot;1&quot;},&quot;880&quot;:{&quot;slidesPerView&quot;:&quot;2&quot;},&quot;1024&quot;:{&quot;slidesPerView&quot;:&quot;3&quot;},&quot;1200&quot;:{&quot;slidesPerView&quot;:&quot;3&quot;},&quot;1366&quot;:{&quot;slidesPerView&quot;:&quot;3&quot;},&quot;2400&quot;:{&quot;slidesPerView&quot;:&quot;3&quot;}},&quot;mousewheel&quot;:{&quot;releaseOnEdges&quot;:true},&quot;navigation&quot;:{&quot;nextEl&quot;:&quot;.elementor-element-a8235e9 .wcf-arrow-next&quot;,&quot;prevEl&quot;:&quot;.elementor-element-a8235e9 .wcf-arrow-prev&quot;},&quot;pagination&quot;:{&quot;el&quot;:&quot;.elementor-element-a8235e9 .swiper-pagination&quot;,&quot;type&quot;:&quot;bullets&quot;,&quot;clickable&quot;:true}}">
+            <div class="swiper-carousel advance_slider swiper">
+                <div class="swiper-wrapper">
+					        <div class="swiper-slide">
+            <img decoding="async" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/02/1.jpg.webp"
+                 alt="Flying Machine">
+
+            <div class="swiper-slide-content">
+				            <h4 class="swiper-slide-title">
+			Flying Machine            </h4>
+													<div class="wcf__btn">
+							<a href="https://brandtalkindia.com/flyingmachine/" class="wcf-btn-default btn-hover-none">
+										Reade More 				</a>
+						</div>
+		            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/03/Snapinsta.app_473710314_18479036851014136_8512443475957063379_n_1080.jpg.webp"
+                 alt="Bira 91 Taproom">
+
+            <div class="swiper-slide-content">
+				            <h4 class="swiper-slide-title">
+			Bira 91 Taproom            </h4>
+													<div class="wcf__btn wcf__btn">
+							<a href="https://brandtalkindia.com/bira/" class="wcf-btn-default btn-hover-none">
+										Reade More 				</a>
+						</div>
+		            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/02/16th-Dec-Post.png.webp"
+                 alt="House of Vitti India">
+
+            <div class="swiper-slide-content">
+				            <h4 class="swiper-slide-title">
+			House of Vitti India            </h4>
+													<div class="wcf__btn wcf__btn wcf__btn">
+							<a href="https://brandtalkindia.com/houseofvittiindia/" class="wcf-btn-default btn-hover-none">
+										Reade More 				</a>
+						</div>
+		            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/Red-Bottle-Post.jpg.webp"
+                 alt="Supr">
+
+            <div class="swiper-slide-content">
+				            <h4 class="swiper-slide-title">
+			Supr            </h4>
+													<div class="wcf__btn wcf__btn wcf__btn wcf__btn">
+							<a href="https://brandtalkindia.com/supr/" class="wcf-btn-default btn-hover-none">
+										Reade More 				</a>
+						</div>
+		            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/02/2-page.png.webp"
+                 alt="Shangri-LA X B&amp;L">
+
+            <div class="swiper-slide-content">
+				            <h4 class="swiper-slide-title">
+			Shangri-LA X B&L            </h4>
+													<div class="wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn">
+							<a href="https://brandtalkindia.com/shangri/" class="wcf-btn-default btn-hover-none">
+										Reade More 				</a>
+						</div>
+		            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/03/Snapinsta.app_361978948_6330679840385745_5335890156967422349_n_1080.jpg.webp"
+                 alt="Red">
+
+            <div class="swiper-slide-content">
+				            <h4 class="swiper-slide-title">
+			Red            </h4>
+													<div class="wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn">
+							<a href="https://brandtalkindia.com/red/" class="wcf-btn-default btn-hover-none">
+										Reade More 				</a>
+						</div>
+		            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/02/12.png.webp"
+                 alt="The Boulevard, Gurugram">
+
+            <div class="swiper-slide-content">
+				            <h4 class="swiper-slide-title">
+			The Boulevard, Gurugram            </h4>
+													<div class="wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn">
+							<a href="https://brandtalkindia.com/theboulevard/" class="wcf-btn-default btn-hover-none">
+										Reade More 				</a>
+						</div>
+		            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/03/FPS-Square-Post.jpg.webp"
+                 alt="Four Points by Sheraton, Navi Mumbai">
+
+            <div class="swiper-slide-content">
+				            <h4 class="swiper-slide-title">
+			Four Points by Sheraton, Navi Mumbai            </h4>
+													<div class="wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn">
+							<a href="https://brandtalkindia.com/fourpoints/" class="wcf-btn-default btn-hover-none">
+										Reade More 				</a>
+						</div>
+		            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/02/9th-Nov.png.webp"
+                 alt="Golden Grain">
+
+            <div class="swiper-slide-content">
+				            <h4 class="swiper-slide-title">
+			Golden Grain            </h4>
+													<div class="wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn">
+							<a href="https://brandtalkindia.com/ddinternationalgoldengrain/" class="wcf-btn-default btn-hover-none">
+										Reade More 				</a>
+						</div>
+		            </div>
+        </div>
+		        <div class="swiper-slide">
+            <img decoding="async" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2025/04/leela.jpg.webp"
+                 alt="The Leela Palace, New Delhi">
+
+            <div class="swiper-slide-content">
+				            <h4 class="swiper-slide-title">
+			The Leela Palace, New Delhi            </h4>
+													<div class="wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn wcf__btn">
+							<a href="https://brandtalkindia.com/the-leela-palace/" class="wcf-btn-default btn-hover-none">
+										Reade More 				</a>
+						</div>
+		            </div>
+        </div>
+		                </div>
+            </div>
+
+							                    <div class="ts-navigation">
+                        <div class="wcf-arrow wcf-arrow-prev" role="button" tabindex="0">
+							                        </div>
+                        <div class="wcf-arrow wcf-arrow-next" role="button" tabindex="0">
+							                        </div>
+                    </div>
+								                    <div class="ts-pagination">
+                        <div class="swiper-pagination"></div>
+                    </div>
+							        </div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-2e35162 testimonials-section e-flex e-con-boxed e-con e-parent" data-id="2e35162" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf_enable_pin_area&quot;:&quot;yes&quot;,&quot;wcf_pin_area_start&quot;:&quot;bottom bottom&quot;,&quot;wcf-animation&quot;:&quot;none&quot;,&quot;wcf_pin_area_end&quot;:&quot;bottom top&quot;,&quot;wcf_pin_breakpoint&quot;:&quot;mobile&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-bddb3e4 e-con-full e-flex e-con e-child" data-id="bddb3e4" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-dfeedc9 elementor-widget__width-initial elementor-widget-mobile__width-inherit wcf-t-animation-text_reveal elementor-widget elementor-widget-wcf--title" data-id="dfeedc9" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;text_reveal&quot;,&quot;text_delay&quot;:0.15,&quot;text_duration&quot;:1,&quot;text_stagger&quot;:0.02,&quot;text_on_scroll&quot;:&quot;yes&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h2 class="wcf--title">What they say about us</h2>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-ec29a51 e-con-full e-flex e-con e-child" data-id="ec29a51" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+		<div class="elementor-element elementor-element-3a05881 e-con-full hide e-flex e-con e-child" data-id="3a05881" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-edc12c7 wcf-t-animation-none elementor-widget elementor-widget-wcf--title" data-id="edc12c7" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;none&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h3 class="wcf--title">4.9</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-70eec74 elementor-widget elementor-widget-rating" data-id="70eec74" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="rating.default">
+				<div class="elementor-widget-container">
+							<div class="e-rating" itemtype="https://schema.org/Rating" itemscope="" itemprop="reviewRating">
+			<meta itemprop="worstRating" content="0">
+			<meta itemprop="bestRating" content="5">
+			<div class="e-rating-wrapper" itemprop="ratingValue" content="5" role="img" aria-label="Rated 5 out of 5">
+							<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<i aria-hidden="true" class="sassly-theme sassly-wcf-icon icon-wcf-star-2"></i>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<i aria-hidden="true" class="sassly-theme sassly-wcf-icon icon-wcf-star-2"></i>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<i aria-hidden="true" class="sassly-theme sassly-wcf-icon icon-wcf-star-2"></i>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<i aria-hidden="true" class="sassly-theme sassly-wcf-icon icon-wcf-star-2"></i>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<i aria-hidden="true" class="sassly-theme sassly-wcf-icon icon-wcf-star-2"></i>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<i aria-hidden="true" class="sassly-theme sassly-wcf-icon icon-wcf-star-2"></i>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<i aria-hidden="true" class="sassly-theme sassly-wcf-icon icon-wcf-star-2"></i>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<i aria-hidden="true" class="sassly-theme sassly-wcf-icon icon-wcf-star-2"></i>				</div>
+			</div>
+						<div class="e-icon">
+				<div class="e-icon-wrapper e-icon-marked">
+					<i aria-hidden="true" class="sassly-theme sassly-wcf-icon icon-wcf-star-2"></i>				</div>
+				<div class="e-icon-wrapper e-icon-unmarked">
+					<i aria-hidden="true" class="sassly-theme sassly-wcf-icon icon-wcf-star-2"></i>				</div>
+			</div>
+						</div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-35e0335 elementor-widget-mobile__width-inherit elementor-widget-laptop__width-initial elementor-widget-tablet__width-initial elementor-widget__width-initial wcf-t-animation-none elementor-widget elementor-widget-wcf--text" data-id="35e0335" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;none&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--text.default">
+				<div class="elementor-widget-container">
+					<div class="wcf--text">(40+ reviews)</div>				</div>
+				</div>
+				<div class="elementor-element elementor-element-89866b9 elementor-widget-laptop__width-initial elementor-widget-mobile__width-inherit wcf-t-animation-none elementor-widget elementor-widget-wcf--title" data-id="89866b9" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;none&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h5 class="wcf--title">Helping world-class company by creative strategies.</h5>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-a30d963 e-con-full e-flex e-con e-child" data-id="a30d963" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-87cc055 elementor-widget elementor-widget-arolax--testimonial" data-id="87cc055" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="arolax--testimonial.default">
+				<div class="elementor-widget-container">
+					        <div class="arolax_testimonial_wrapper arolax__testimonial-3" data-settings="{&quot;loop&quot;:true,&quot;speed&quot;:700,&quot;allowTouchMove&quot;:&quot;false&quot;,&quot;slidesPerView&quot;:&quot;2&quot;,&quot;spaceBetween&quot;:0,&quot;effect&quot;:&quot;slide&quot;,&quot;autoplay&quot;:{&quot;delay&quot;:3000,&quot;disableOnInteraction&quot;:&quot;true&quot;},&quot;navigation&quot;:{&quot;nextEl&quot;:&quot;.elementor-element-87cc055 .wcf-arrow-next&quot;,&quot;prevEl&quot;:&quot;.elementor-element-87cc055 .wcf-arrow-prev&quot;},&quot;pagination&quot;:{&quot;el&quot;:&quot;.elementor-element-87cc055 .swiper-pagination&quot;,&quot;clickable&quot;:true},&quot;breakpoints&quot;:{&quot;767&quot;:{&quot;slidesPerView&quot;:&quot;1&quot;},&quot;880&quot;:{&quot;slidesPerView&quot;:&quot;1&quot;},&quot;1024&quot;:{&quot;slidesPerView&quot;:&quot;2&quot;},&quot;1200&quot;:{&quot;slidesPerView&quot;:&quot;2&quot;},&quot;1366&quot;:{&quot;slidesPerView&quot;:&quot;2&quot;},&quot;2400&quot;:{&quot;slidesPerView&quot;:&quot;2&quot;}}}">
+
+            <div class="arolax_testimonial_slider swiper" style="position: static" dir="ltr">
+                <div class="swiper-wrapper">
+					                        <div class="swiper-slide">
+	                                <div class="slide elementor-repeater-item-478a49d">
+            <div class="top_text"></div>
+	        <div class="top-wrap">
+		                            <div class="quote">
+                        <img decoding="async" src="https://crowdytheme.com/wp/arolax/branding-agency/wp-content/uploads/sites/13/2024/06/quote-icon.webp" alt="Quote">
+                    </div>
+		                    </div>
+            <div class="feedback">
+		        It's always been a delight working with BrandTalk.</br>
+They took the effort to learn about our brand and goals, which made their methods highly successful.</br>
+They consistently keep us updated on all the campaigns and collaborations and they have excellent communication skills.
+I heartily urge anyone looking for excellent PR and Communication services to contact Brand Talk.
+            </div>
+            <div class="wrap">
+		        <div class="author">
+			                            <div class="info">
+                        <div class="name">Maate by Priyanka Chaudhary Raina</div>
+                        <div class="designation"></div>
+                    </div>
+                </div>
+	                        </div>
+        </div>
+		                        </div>
+					                        <div class="swiper-slide">
+	                                <div class="slide elementor-repeater-item-b89a0d1">
+            <div class="top_text"></div>
+	        <div class="top-wrap">
+		                            <div class="quote">
+                        <img decoding="async" src="https://crowdytheme.com/wp/arolax/branding-agency/wp-content/uploads/sites/13/2024/06/quote-icon.webp" alt="Quote">
+                    </div>
+		                    </div>
+            <div class="feedback">
+		        Working with Brand Talk has been a relief compared to our past agency experiences. Their team is patient, understanding, and highly receptive to feedback. They are always available, even on weekends, making collaboration seamless. The team's culture speaks volumes, as they consistently handle our needs with remarkable patience and understanding. Designer Divesh is exceptionally talented and quickly executes concepts, while our account manager Shambhavi is responsive and dedicated. Overall, their positive outlook and professionalism make them a fantastic team to work with. We look forward to future collaborations.
+            </div>
+            <div class="wrap">
+		        <div class="author">
+			                            <div class="info">
+                        <div class="name">Westin Goa</div>
+                        <div class="designation"></div>
+                    </div>
+                </div>
+	                        </div>
+        </div>
+		                        </div>
+					                        <div class="swiper-slide">
+	                                <div class="slide elementor-repeater-item-310a719">
+            <div class="top_text"></div>
+	        <div class="top-wrap">
+		                            <div class="quote">
+                        <img decoding="async" src="https://crowdytheme.com/wp/arolax/branding-agency/wp-content/uploads/sites/13/2024/06/quote-icon.webp" alt="Quote">
+                    </div>
+		                    </div>
+            <div class="feedback">
+		        I highly recommend Brand Talk for their exceptional expertise in social media marketing. We have been working with them for five months, and the results have exceeded our expectations. They deeply understand our brand and industry, tailoring strategies to meet our goals. Their professionalism, communication, and responsiveness made the process seamless and efficient. Some key strengths include strategic planning, creative content, community engagement, and a strong influencer network. Their passion and expertise make them an invaluable partner in today’s digital landscape.
+            </div>
+            <div class="wrap">
+		        <div class="author">
+			                            <div class="info">
+                        <div class="name">Barista Coffee Company </div>
+                        <div class="designation"></div>
+                    </div>
+                </div>
+	                        </div>
+        </div>
+		                        </div>
+					                        <div class="swiper-slide">
+	                                <div class="slide elementor-repeater-item-8d15f79">
+            <div class="top_text"></div>
+	        <div class="top-wrap">
+		                            <div class="quote">
+                        <img decoding="async" src="https://crowdytheme.com/wp/arolax/branding-agency/wp-content/uploads/sites/13/2024/06/quote-icon.webp" alt="Quote">
+                    </div>
+		                    </div>
+            <div class="feedback">
+		        From the very beginning, their team exhibited unparalleled professionalism, creativity, and dedication in promoting the resort. The team’s ability to identify captivating stories about the resort ensured that the right messages reached the target audience. Their passion for excellence and commitment to delivering exceptional results make them a true industry leader. The team’s promptness, dedication and the zeal to always deliver top results is what stands them apart. Wishing the team many more successful years ahead.            </div>
+            <div class="wrap">
+		        <div class="author">
+			                            <div class="info">
+                        <div class="name">Courtyard by Marriott Aravali Resort</div>
+                        <div class="designation"></div>
+                    </div>
+                </div>
+	                        </div>
+        </div>
+		                        </div>
+					                        <div class="swiper-slide">
+	                                <div class="slide elementor-repeater-item-184dcb1">
+            <div class="top_text"></div>
+	        <div class="top-wrap">
+		                            <div class="quote">
+                        <img decoding="async" src="https://crowdytheme.com/wp/arolax/branding-agency/wp-content/uploads/sites/13/2024/06/quote-icon.webp" alt="Quote">
+                    </div>
+		                    </div>
+            <div class="feedback">
+		        I have been working with Brand Talk for years now and I would recommend them to anyone with the utmost confidence. Their founder Ruhani Mann has an incredible vision and this definitely shows in the professionalism displayed by her and the entire team. They have incredible expertise in social media, PR, events and just about anything marketing related. They’ve been such an integral part of our journey and I truly cherish this partnership - here’s to this epic and enduring relationship!            </div>
+            <div class="wrap">
+		        <div class="author">
+			                            <div class="info">
+                        <div class="name">Flying Machine by Arvind Fashions</div>
+                        <div class="designation"></div>
+                    </div>
+                </div>
+	                        </div>
+        </div>
+		                        </div>
+					                        <div class="swiper-slide">
+	                                <div class="slide elementor-repeater-item-772fa60">
+            <div class="top_text"></div>
+	        <div class="top-wrap">
+		                            <div class="quote">
+                        <img decoding="async" src="https://crowdytheme.com/wp/arolax/branding-agency/wp-content/uploads/sites/13/2024/06/quote-icon.webp" alt="Quote">
+                    </div>
+		                    </div>
+            <div class="feedback">
+		        Till date everyone from Brandtalk have been active and have a sense of accountability as well as ownership for every work they have been involved into, Would highly recommend!
+            </div>
+            <div class="wrap">
+		        <div class="author">
+			                            <div class="info">
+                        <div class="name">Koca by Yuvraj Singh</div>
+                        <div class="designation"></div>
+                    </div>
+                </div>
+	                        </div>
+        </div>
+		                        </div>
+					                        <div class="swiper-slide">
+	                                <div class="slide elementor-repeater-item-8b4baaa">
+            <div class="top_text"></div>
+	        <div class="top-wrap">
+		                            <div class="quote">
+                        <img decoding="async" src="https://crowdytheme.com/wp/arolax/branding-agency/wp-content/uploads/sites/13/2024/06/quote-icon.webp" alt="Quote">
+                    </div>
+		                    </div>
+            <div class="feedback">
+		        We’ve been working with Brand Talk since the past two years, and honestly, they feel like part of our team. Right from the start, they just got us—our vision, our voice—and they’ve been finding smart, creative ways to tell our brand’s story ever since.
+In an industry as competitive as beauty and grooming, having a PR team that truly understands your business and cares about your success is everything. We’re grateful for their dedication, and we can’t wait to see what we do next together.            </div>
+            <div class="wrap">
+		        <div class="author">
+			                            <div class="info">
+                        <div class="name">Looks Salon - Samay Dutta, Managing Director</div>
+                        <div class="designation"></div>
+                    </div>
+                </div>
+	                        </div>
+        </div>
+		                        </div>
+					                        <div class="swiper-slide">
+	                                <div class="slide elementor-repeater-item-e0e613a">
+            <div class="top_text"></div>
+	        <div class="top-wrap">
+		                            <div class="quote">
+                        <img decoding="async" src="https://crowdytheme.com/wp/arolax/branding-agency/wp-content/uploads/sites/13/2024/06/quote-icon.webp" alt="Quote">
+                    </div>
+		                    </div>
+            <div class="feedback">
+		        Working with Brandtalk has been an exceptional experience. Their strategic approach, attention to detail, and flawless execution have consistently exceeded our expectations. What we particularly appreciate is their commitment to collaboration and team integration — they operate not just as an external agency, but as a true partner aligned with our vision. From creative direction to timely delivery, every aspect of their work reflects professionalism and a deep understanding of our brand objectives. We look forward to continuing this successful partnership.
+
+The Boulevard at Magnum Global Park            </div>
+            <div class="wrap">
+		        <div class="author">
+			                            <div class="info">
+                        <div class="name">The Boulevard</div>
+                        <div class="designation"></div>
+                    </div>
+                </div>
+	                        </div>
+        </div>
+		                        </div>
+					                </div>
+            </div>
+
+            <!-- navigation and pagination -->
+							                    <div class="ts-navigation">
+                        <div class="wcf-arrow wcf-arrow-prev" role="button" tabindex="0">
+							<i aria-hidden="true" class="arolax-theme arolax-wcf-icon icon-wcf-arrow-left"></i>                        </div>
+                        <div class="wcf-arrow wcf-arrow-next" role="button" tabindex="0">
+							<i aria-hidden="true" class="arolax-theme arolax-wcf-icon icon-wcf-arrow-right-1"></i>                        </div>
+                    </div>
+				
+				                    <div class="ts-pagination">
+                        <div class="swiper-pagination"></div>
+                    </div>
+							        </div>
+						</div>
+				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-f51375a e-con-full e-flex e-con e-child" data-id="f51375a" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-0f1f54f elementor-widget elementor-widget-wcf--brand-slider" data-id="0f1f54f" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--brand-slider.default">
+				<div class="elementor-widget-container">
+							<div class="wcf__slider-wrapper wcf--brand-slider-wrapper" data-settings="{&quot;loop&quot;:true,&quot;speed&quot;:5000,&quot;allowTouchMove&quot;:true,&quot;slidesPerView&quot;:&quot;7&quot;,&quot;spaceBetween&quot;:50,&quot;autoplay&quot;:{&quot;delay&quot;:1,&quot;disableOnInteraction&quot;:&quot;true&quot;},&quot;grid&quot;:{&quot;rows&quot;:null,&quot;fill&quot;:&quot;row&quot;},&quot;breakpoints&quot;:{&quot;767&quot;:{&quot;slidesPerView&quot;:&quot;2&quot;,&quot;spaceBetween&quot;:50},&quot;880&quot;:{&quot;slidesPerView&quot;:&quot;4&quot;,&quot;spaceBetween&quot;:50},&quot;1024&quot;:{&quot;slidesPerView&quot;:&quot;4&quot;,&quot;spaceBetween&quot;:50},&quot;1200&quot;:{&quot;slidesPerView&quot;:&quot;5&quot;,&quot;spaceBetween&quot;:50},&quot;1366&quot;:{&quot;slidesPerView&quot;:&quot;7&quot;,&quot;spaceBetween&quot;:50},&quot;2400&quot;:{&quot;slidesPerView&quot;:&quot;7&quot;,&quot;spaceBetween&quot;:50}}}">
+			<!-- Slider main container -->
+			<div class="wcf__slider swiper" dir="ltr" style="position: static">
+				<!-- Additional required wrapper -->
+				<div class="swiper-wrapper">
+					<!-- Slides -->
+					<div class="swiper-slide"><img decoding="async" class="swiper-slide-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/22.png.webp" alt="22" /></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/26.png.webp" alt="26" /></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/21.png.webp" alt="21" /></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/15.png.webp" alt="15" /></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/16.png.webp" alt="16" /></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/18.png.webp" alt="18" /></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/14.png.webp" alt="14" /></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/13.png.webp" alt="13" /></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/9.png.webp" alt="9" /></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/7.png.webp" alt="7" /></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" src="https://brandtalkindia.com/wp-content/webp-express/webp-images/uploads/2024/11/3.png.webp" alt="3" /></div>				</div>
+				<!-- navigation and pagination -->
+									
+									
+			</div>
+		</div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-3f8bfa4 e-flex e-con-boxed e-con e-parent" data-id="3f8bfa4" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf_enable_pin_area&quot;:&quot;yes&quot;,&quot;wcf-animation&quot;:&quot;none&quot;,&quot;wcf_pin_area_start&quot;:&quot;top top&quot;,&quot;wcf_pin_area_end&quot;:&quot;bottom top&quot;,&quot;wcf_pin_breakpoint&quot;:&quot;mobile&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-5aba245 e-con-full e-flex e-con e-child" data-id="5aba245" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-7b4c363 wcf-t-animation-text_reveal elementor-widget elementor-widget-wcf--title" data-id="7b4c363" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;text_reveal&quot;,&quot;text_delay&quot;:0.15,&quot;text_duration&quot;:1,&quot;text_stagger&quot;:0.02,&quot;text_on_scroll&quot;:&quot;yes&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h2 class="wcf--title">Have a project in mind?</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-1393538 elementor-widget__width-initial elementor-widget-mobile__width-inherit wcf-t-animation-text_reveal elementor-widget elementor-widget-wcf--title" data-id="1393538" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;text_reveal&quot;,&quot;text_delay&quot;:0.15,&quot;text_duration&quot;:1,&quot;text_stagger&quot;:0.02,&quot;text_on_scroll&quot;:&quot;yes&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h2 class="wcf--title">Let’s work together</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-66c77fd elementor-widget elementor-widget-wcf--arolax-button" data-id="66c77fd" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--arolax-button.default">
+				<div class="elementor-widget-container">
+					        <div class="wc-btn-wrapper style-1">
+			                <a href="https://brandtalkindia.com/contact-us/" class="wc-btn-group">
+                <span class="wc-btn-play">
+	                <i aria-hidden="true" class="arolax-theme arolax-wcf-icon icon-wcf-arrow-up1"></i>                </span>
+                    <span class="wc-btn-primary">
+                    Get in touch                </span>
+                    <span class="wc-btn-play">
+		            <i aria-hidden="true" class="arolax-theme arolax-wcf-icon icon-wcf-arrow-up1"></i>                </span>
+                </a>
+			        </div>
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		<style>.elementor-8217 .elementor-element.elementor-element-9035f8f{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-8217 .elementor-element.elementor-element-9035f8f:not(.elementor-motion-effects-element-type-background), .elementor-8217 .elementor-element.elementor-element-9035f8f > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#FFFFFF;}.elementor-8217 .elementor-element.elementor-element-a10773d{--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:center;--gap:0px 0px;--row-gap:0px;--column-gap:0px;border-style:solid;--border-style:solid;border-width:1px 0px 1px 0px;--border-top-width:1px;--border-right-width:0px;--border-bottom-width:1px;--border-left-width:0px;border-color:#FFFFFF14;--border-color:#FFFFFF14;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:40px;--padding-bottom:30px;--padding-left:0px;--padding-right:0px;}.elementor-8217 .elementor-element.elementor-element-38ae2a1{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-8217 .elementor-element.elementor-element-38ae2a1.e-con{--align-self:center;}.elementor-8217 .elementor-element.elementor-element-7c07afc{text-align:left;}.elementor-8217 .elementor-element.elementor-element-7c07afc .wcf--title{color:#000000;font-family:"Teko", Sans-serif;font-size:17px;font-weight:400;text-transform:uppercase;}.elementor-8217 .elementor-element.elementor-element-7c07afc .wcf--title .highlight{color:#f00000;}.elementor-8217 .elementor-element.elementor-element-aeecf5d{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-widget-icon-list .elementor-icon-list-item:not(:last-child):after{border-color:var( --e-global-color-text );}.elementor-widget-icon-list .elementor-icon-list-icon i{color:var( --e-global-color-primary );}.elementor-widget-icon-list .elementor-icon-list-icon svg{fill:var( --e-global-color-primary );}.elementor-widget-icon-list .elementor-icon-list-item > .elementor-icon-list-text, .elementor-widget-icon-list .elementor-icon-list-item > a{font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );}.elementor-widget-icon-list .elementor-icon-list-text{color:var( --e-global-color-secondary );}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child){padding-block-end:calc(45px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child){margin-block-start:calc(45px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item{margin-inline:calc(45px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items.elementor-inline-items{margin-inline:calc(-45px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after{inset-inline-end:calc(-45px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-icon i{transition:color 0.3s;}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-icon svg{transition:fill 0.3s;}.elementor-8217 .elementor-element.elementor-element-5f83151{--e-icon-list-icon-size:14px;--icon-vertical-offset:0px;}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-item > a{font-family:"Teko", Sans-serif;font-size:22px;font-weight:400;text-transform:uppercase;}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-text{color:#000000;transition:color 0.3s;}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-item:hover .elementor-icon-list-text{color:#FF0000;}.elementor-8217 .elementor-element.elementor-element-5736154{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-8217 .elementor-element.elementor-element-5736154.e-con{--align-self:center;}.elementor-8217 .elementor-element.elementor-element-c983ab8 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-8217 .elementor-element.elementor-element-c983ab8 .wcf--social-icons ul{justify-content:flex-end;align-items:flex-end;display:flex;flex-direction:row;gap:15px;}.elementor-8217 .elementor-element.elementor-element-c983ab8 .wcf-social-icon{color:#000000;fill:#000000;--icon-size:20px;}.elementor-8217 .elementor-element.elementor-element-c983ab8 .wcf-social-icon:hover, .elementor-8217 .elementor-element.elementor-element-c983ab8 .wcf-social-icon:focus{color:#FF0000;fill:#FF0000;}@media(max-width:1200px){.elementor-8217 .elementor-element.elementor-element-7c07afc .wcf--title{font-size:19px;}}@media(min-width:768px){.elementor-8217 .elementor-element.elementor-element-38ae2a1{--width:20%;}.elementor-8217 .elementor-element.elementor-element-aeecf5d{--width:60%;}.elementor-8217 .elementor-element.elementor-element-5736154{--width:20%;}}@media(max-width:1366px) and (min-width:768px){.elementor-8217 .elementor-element.elementor-element-38ae2a1{--width:30%;}.elementor-8217 .elementor-element.elementor-element-aeecf5d{--width:50%;}}@media(min-width:2400px){.elementor-8217 .elementor-element.elementor-element-7c07afc .wcf--title{font-size:17px;}}@media(max-width:1366px){.elementor-8217 .elementor-element.elementor-element-7c07afc{text-align:left;}.elementor-8217 .elementor-element.elementor-element-7c07afc .wcf--title{font-size:20px;}}@media(max-width:1024px){.elementor-8217 .elementor-element.elementor-element-7c07afc{text-align:left;}.elementor-8217 .elementor-element.elementor-element-7c07afc .wcf--title{font-size:19px;}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child){padding-block-end:calc(25px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child){margin-block-start:calc(25px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item{margin-inline:calc(25px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items.elementor-inline-items{margin-inline:calc(-25px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after{inset-inline-end:calc(-25px/2);}}@media(max-width:880px){.elementor-8217 .elementor-element.elementor-element-a10773d{--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:30px;--padding-bottom:20px;--padding-left:15px;--padding-right:15px;}.elementor-8217 .elementor-element.elementor-element-7c07afc{text-align:left;}.elementor-8217 .elementor-element.elementor-element-7c07afc .wcf--title{font-size:16px;}.elementor-8217 .elementor-element.elementor-element-aeecf5d{--justify-content:center;}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child){padding-block-end:calc(20px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child){margin-block-start:calc(20px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item{margin-inline:calc(20px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items.elementor-inline-items{margin-inline:calc(-20px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after{inset-inline-end:calc(-20px/2);}.elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-8217 .elementor-element.elementor-element-5f83151 .elementor-icon-list-item > a{font-size:18px;}}@media(max-width:767px){.elementor-8217 .elementor-element.elementor-element-a10773d{--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:30px;--padding-bottom:20px;--padding-left:15px;--padding-right:15px;}.elementor-8217 .elementor-element.elementor-element-38ae2a1.e-con{--order:3;}.elementor-8217 .elementor-element.elementor-element-7c07afc{text-align:center;}.elementor-8217 .elementor-element.elementor-element-aeecf5d{--padding-top:10px;--padding-bottom:5px;--padding-left:0px;--padding-right:0px;}.elementor-8217 .elementor-element.elementor-element-aeecf5d.e-con{--order:2;}.elementor-8217 .elementor-element.elementor-element-5736154{--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-8217 .elementor-element.elementor-element-5736154.e-con{--order:1;}.elementor-8217 .elementor-element.elementor-element-c983ab8 .wcf--social-icons ul{justify-content:center;align-items:center;}}</style>		<div data-elementor-type="wp-post" data-elementor-id="8217" class="elementor elementor-8217">
+				<div class="elementor-element elementor-element-9035f8f e-flex e-con-boxed e-con e-parent" data-id="9035f8f" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-a10773d e-con-full e-flex e-con e-child" data-id="a10773d" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+		<div class="elementor-element elementor-element-38ae2a1 e-con-full e-flex e-con e-child" data-id="38ae2a1" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-7c07afc wcf-t-animation-none elementor-widget elementor-widget-wcf--title" data-id="7c07afc" data-element_type="widget" data-settings="{&quot;wcf_text_animation&quot;:&quot;none&quot;,&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--title.default">
+				<div class="elementor-widget-container">
+					<h2 class="wcf--title">© 2024 Brand Talk India</h2>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-aeecf5d e-con-full footmid e-flex e-con e-child" data-id="aeecf5d" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-5f83151 elementor-icon-list--layout-inline elementor-align-center elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="5f83151" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items elementor-inline-items">
+							<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://brandtalkindia.com/OurWork/">
+
+											<span class="elementor-icon-list-text">Our Work</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://brandtalkindia.com/careers">
+
+											<span class="elementor-icon-list-text">Career</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://brandtalkindia.com/contact-us">
+
+											<span class="elementor-icon-list-text">Contact Us</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://brandtalkindia.com/about-us">
+
+											<span class="elementor-icon-list-text">About Us</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://brandtalkindia.com/privacy-policy">
+
+											<span class="elementor-icon-list-text">Privacy Policy</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-5736154 e-con-full e-flex e-con e-child" data-id="5736154" data-element_type="container" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}">
+				<div class="elementor-element elementor-element-c983ab8 elementor-widget elementor-widget-wcf--social-icons" data-id="c983ab8" data-element_type="widget" data-settings="{&quot;wcf-animation&quot;:&quot;none&quot;}" data-widget_type="wcf--social-icons.default">
+				<div class="elementor-widget-container">
+							<div class="wcf--social-icons">
+			<ul>
+									<li>
+						<a class="elementor-icon wcf-social-icon social-icon- elementor-repeater-item-666096d" href="https://www.instagram.com/brandtalkindia/" target="_blank">
+							<span class="elementor-screen-only">Instagram</span>
+							<svg class="e-font-icon-svg e-fab-instagram" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg>						</a>
+					</li>
+										<li>
+						<a class="elementor-icon wcf-social-icon social-icon- elementor-repeater-item-4daa8b5" href="https://www.facebook.com/profile.php?id=61553021470584" target="_blank">
+							<span class="elementor-screen-only">Facebook</span>
+							<svg class="e-font-icon-svg e-fab-facebook" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"></path></svg>						</a>
+					</li>
+										<li>
+						<a class="elementor-icon wcf-social-icon social-icon- elementor-repeater-item-44a56cd" href="https://www.linkedin.com/company/brand-talk-india/" target="_blank">
+							<span class="elementor-screen-only">Linkedin</span>
+							<svg class="e-font-icon-svg e-fab-linkedin" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg>						</a>
+					</li>
+								</ul>
+		</div>
+						</div>
+				</div>
+				</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		</div><!-- #page -->
+</div></div><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/arolax/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+        <div class="wcf-image-generator-popup">
+            <div class="wcf-image-generator-popup-wrapper">
+                <div class="image-generator-post-wrapper">
+
+                </div>
+            </div>
+        </div>
+					<script>
+				const lazyloadRunObserver = () => {
+					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+						entries.forEach( ( entry ) => {
+							if ( entry.isIntersecting ) {
+								let lazyloadBackground = entry.target;
+								if( lazyloadBackground ) {
+									lazyloadBackground.classList.add( 'e-lazyloaded' );
+								}
+								lazyloadBackgroundObserver.unobserve( entry.target );
+							}
+						});
+					}, { rootMargin: '200px 0px 200px 0px' } );
+					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+						lazyloadBackgroundObserver.observe( lazyloadBackground );
+					} );
+				};
+				const events = [
+					'DOMContentLoaded',
+					'elementor/lazyload/observe',
+				];
+				events.forEach( ( event ) => {
+					document.addEventListener( event, lazyloadRunObserver );
+				} );
+			</script>
+			<link rel='stylesheet' id='elementor-post-8648-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/css/post-8648.css?ver=1767994581' type='text/css' media='all' />
+<link rel='stylesheet' id='wcf--nav-menu-css' href='https://brandtalkindia.com/wp-content/plugins/animation-addons-for-elementor/assets/css/widgets/nav-menu.min.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='arolax-header-offcanvas-css' defer href='https://brandtalkindia.com/wp-content/plugins/arolax-essential/assets/css/offcanvas.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='wcf--advance-slider-css' href='https://brandtalkindia.com/wp-content/plugins/arolax-essential/assets/css/advance-slider.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='arolax-testimonial-css' href='https://brandtalkindia.com/wp-content/plugins/arolax-essential/assets/css/arolax-testimonial.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='arolax-button-css' href='https://brandtalkindia.com/wp-content/plugins/arolax-essential/assets/css/arolax-button.css?ver=6.9' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-post-8217-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/css/post-8217.css?ver=1767994582' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-gf-local-teko-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/google-fonts/css/teko.css?ver=1743622003' type='text/css' media='all' />
+<link rel='stylesheet' id='widget-icon-list-css' href='https://brandtalkindia.com/wp-content/uploads/elementor/css/custom-widget-icon-list.min.css?ver=1767994580' type='text/css' media='all' />
+<script type="text/javascript" id="arolax-essential--global-core-js-extra">
+/* <![CDATA[ */
+var AROLAX_ADDONS_JS = {"ajaxUrl":"https://brandtalkindia.com/wp-admin/admin-ajax.php","_wpnonce":"ff1e06dac5"};
+//# sourceURL=arolax-essential--global-core-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/arolax-essential/assets/js/wcf--global-core.min.js?ver=6.9" id="arolax-essential--global-core-js"></script>
+<script type="text/javascript" id="wpcustom-cursors-js-extra">
+/* <![CDATA[ */
+var added_cursors = [];
+var created_cursors = [];
+//# sourceURL=wpcustom-cursors-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/wp-custom-cursors/public/js/wp_custom_cursors_main_script.js?ver=3.3" id="wpcustom-cursors-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1" id="wp-hooks-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375" id="wp-i18n-js"></script>
+<script type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.4" id="swv-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.4" id="contact-form-7-js"></script>
+<script type="text/javascript" id="wpcf7-redirect-script-js-extra">
+/* <![CDATA[ */
+var wpcf7r = {"ajax_url":"https://brandtalkindia.com/wp-admin/admin-ajax.php"};
+//# sourceURL=wpcf7-redirect-script-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/wpcf7-redirect/build/assets/frontend-script.js?ver=2c532d7e2be36f6af233" id="wpcf7-redirect-script-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/extension-for-animation-addons/assets/lib/gsap.min.js?ver=6.9" id="gsap-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/extension-for-animation-addons/assets/lib/ScrollSmoother.min.js?ver=6.9" id="scrollSmoother-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/extension-for-animation-addons/assets/lib/ScrollToPlugin.min.js?ver=6.9" id="scrollTo-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/extension-for-animation-addons/assets/lib/ScrollTrigger.min.js?ver=6.9" id="scrollTrigger-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/extension-for-animation-addons/assets/lib/SplitText.min.js?ver=6.9" id="split-text-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/extension-for-animation-addons/assets/lib/jquery.magnific-popup.min.js?ver=6.9" id="magnific-popup-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/extension-for-animation-addons/assets/lib/mixitup.min.js?ver=6.9" id="mixitup-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/extension-for-animation-addons/assets/js/wcf-addons-ex.js?ver=6.9" id="wcf--addons-ex-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/themes/arolax/assets/js/bootstrap.bundle.min.js?ver=2" id="bootstrap-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/arolax-essential/assets/js/jquery.meanmenu.min.js?ver=6.9" id="meanmenu-js"></script>
+<script type="text/javascript" id="arolax-script-js-extra">
+/* <![CDATA[ */
+var arolax_obj = {"ajax_url":"https://brandtalkindia.com/wp-admin/admin-ajax.php","cart_update_qty_change":""};
+//# sourceURL=arolax-script-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/themes/arolax/assets/js/script.js?ver=2" id="arolax-script-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/page-links-to/dist/new-tab.js?ver=3.3.7" id="page-links-to-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.34.1" id="elementor-webpack-runtime-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.34.1" id="elementor-frontend-modules-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
+<script type="text/javascript" id="elementor-frontend-js-before">
+/* <![CDATA[ */
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":true},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":true},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":true},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":true}},
+"hasCustomBreakpoints":true},"version":"3.34.1","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"nested-elements":true,"home_screen":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"cloud-library":true,"e_opt_in_v4_page":true,"e_interactions":true,"import-export-customization":true},"urls":{"assets":"https:\/\/brandtalkindia.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/brandtalkindia.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/brandtalkindia.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"22338215f2"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_mobile_extra","viewport_tablet","viewport_tablet_extra","viewport_laptop","viewport_widescreen"],"body_background_background":"classic","global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":17196,"title":"Brand%20Talk%20India","excerpt":"","featuredImage":false}};
+//# sourceURL=elementor-frontend-js-before
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.34.1" id="elementor-frontend-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5" id="swiper-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/animation-addons-for-elementor/assets/js/widgets/slider.min.js?ver=2.4.9" id="wcf--slider-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/animation-addons-for-elementor/assets/js/widgets/nav-menu.min.js?ver=2.4.9" id="wcf--nav-menu-js"></script>
+<script type="text/javascript" defer src="https://brandtalkindia.com/wp-content/plugins/arolax-essential/assets//js/widgets/offcanvas-menu.js?ver=6.9" id="wcf-offcanvas-menu-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/arolax-essential/assets//js/widgets/advance-slider-effects.js?ver=6.9" id="advance-slider-effects-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/arolax-essential/assets//js/widgets/advance-slider.js?ver=6.9" id="wcf--advance-slider-js"></script>
+<script type="text/javascript" src="https://brandtalkindia.com/wp-content/plugins/arolax-essential/assets//js/widgets/arolax-testimonial.js?ver=6.9" id="arolax-testimonial-js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://brandtalkindia.com/wp-includes/js/wp-emoji-release.min.js?ver=6.9"}}
+</script>
+<script type="module">
+/* <![CDATA[ */
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://brandtalkindia.com/wp-includes/js/wp-emoji-loader.min.js
+/* ]]> */
+</script>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'sg2plzcpnl458818'},{'dcenter':'sg2'},{'cp_id':'9895398'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>
+
+<!-- Page supported by LiteSpeed Cache 7.7 on 2026-01-12 10:28:44 -->

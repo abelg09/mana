@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gzattached_assets/*.mov
+attached_assets/*.MP4
+client/public/videos/
+*.mp4
+*.mov
+node_modules/
+*.mp4
+*.mov
+client/public/videos/
